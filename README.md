@@ -22,11 +22,71 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+```
+<html>
+    <head>
+        <title>HTML5 CANVAS</title>
+        <style>
+            canvas
+            {
+                border: 4px solid black;
+                background-color: yellow;
+            }
+        </style>
+    </head>
+    <body>
+        <canvas id="can" height="700" width="1000"></canvas>
+        <script>
+            var r = document.getElementById('can')
+            var ctx = r.getContext('2d')
+            ctx.beginPath();
+            ctx.arc(500,300,170,0,2*Math.PI);
+            ctx.fillStyle='green';
+            ctx.strokeStyle='blue';
+            ctx.lineWidth=7
+            ctx.stroke();
+            ctx.fill();
+            ctx.beginPath();
+            ctx.arc(550,250,40,0,2*Math.PI);
+            ctx.fillStyle='white';
+            ctx.strokeStyle='black';
+             ctx.lineWidth=7
+            ctx.stroke();
+            ctx.fill();
+            ctx.beginPath();
+            ctx.arc(430,250,40,0,2*Math.PI);
+            ctx.fillStyle='white';
+            ctx.strokeStyle='black';
+            ctx.lineWidth=7
+            ctx.stroke();
+            ctx.fill();
+            ctx.beginPath();
+            ctx.arc(430,250,20,0,2*Math.PI)
+            ctx.fillStyle='black';
+            ctx.fill();
+            ctx.beginPath();
+            ctx.arc(550,250,20,0,2*Math.PI)
+            ctx.fillStyle='black';
+            ctx.fill();
+            ctx.beginPath();
+            ctx.arc(490,330,90,0,Math.PI)
+            ctx.fillStyle='red';
+            ctx.strokeStyle='black';
+            ctx.lineWidth=7
+            ctx.fill();
+            ctx.stroke();
+            ctx.font= '40px Arial';
+            ctx.fillStyle='blue';
+            ctx.fillText('Indrajeet Kar - 26011904',230,540);
 
+        </script>
+    </body>
+</html>
+```
 
 
 ## OUTPUT
-
+![alt text](image.png)
 
 
 ## RESULT
